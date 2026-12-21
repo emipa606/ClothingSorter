@@ -1,51 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <CS_SettingLayerCategories>Catégories de couches</CS_SettingLayerCategories>
-  <CS_SettingLayerCategoriesDescription>Les vêtements doivent-ils être triés selon la couche qu'ils recouvrent?</CS_SettingLayerCategoriesDescription>
-  <CS_SettingTechCategories>Catégories technologiques</CS_SettingTechCategories>
-  <CS_SettingTechCategoriesDescription>Les vêtements doivent-ils être triés en fonction de leur niveau technologique?</CS_SettingTechCategoriesDescription>
-  <CS_SettingModCategories>Catégories de mod</CS_SettingModCategories>
-  <CS_SettingModCategoriesDescription>Les vêtements doivent-ils être triés en fonction du mod à partir duquel ils sont ajoutés?</CS_SettingModCategoriesDescription>
-  <CS_SettingDeselectOptions>Deux catégories au maximum peuvent être sélectionnées en même temps</CS_SettingDeselectOptions>
-  <CS_SettingCombineLayers>Combinez des catégories de couches avec le même nom</CS_SettingCombineLayers>
-  <CS_SettingCombineLayersDescription>Si deux couches ou plus ont la même étiquette, doivent-elles être combinées en une seule catégorie?</CS_SettingCombineLayersDescription>
-  <CS_SettingArmoredCategories>Sous-catégories armure</CS_SettingArmoredCategories>
-  <CS_SettingArmoredCategoriesDescription>Les vêtements avec des valeurs d'armure devraient-ils être classés dans une sous-catégorie?</CS_SettingArmoredCategoriesDescription>
-  <CS_SettingArmoredLowValue>Valeur à partir de laquelle un vêtement est considéré comme une armure : {0}%</CS_SettingArmoredLowValue>
-  <CS_SettingArmoredMin>0% armure</CS_SettingArmoredMin>
-  <CS_SettingArmoredMax>200% armure</CS_SettingArmoredMax>
-  <CS_SettingPsyfocusCategories>Sous-catégories Psyfocus</CS_SettingPsyfocusCategories>
-  <CS_SettingPsyfocusCategoriesDescription>Les vêtements avec des valeurs psyfocus doivent-ils être triés dans une sous-catégorie?</CS_SettingPsyfocusCategoriesDescription>
-  <CS_SettingRoyaltyCategories>Sous-catégories de Royalty</CS_SettingRoyaltyCategories>
-  <CS_SettingRoyaltyCategoriesDescription>Les vêtements Royalty devraient-ils être classés dans une sous-catégorie?</CS_SettingRoyaltyCategoriesDescription>
+  <CS_SettingLayerCategories>Catégories par couche</CS_SettingLayerCategories>
+  <CS_SettingLayerCategoriesDescription>Trier les habits selon la couche qu'ils couvrent ?</CS_SettingLayerCategoriesDescription>
+  <CS_SettingTechCategories>Catégories par niveau technologique</CS_SettingTechCategories>
+  <CS_SettingTechCategoriesDescription>Trier les habits selon leur niveau technologique ?</CS_SettingTechCategoriesDescription>
+  <CS_SettingModCategories>Catégories par mod</CS_SettingModCategories>
+  <CS_SettingModCategoriesDescription>Trier les habits selon le mod qui les ajoute ?</CS_SettingModCategoriesDescription>
+  <CS_SettingDeselectOptions>Deux catégories au plus peuvent être choisies en même temps</CS_SettingDeselectOptions>
+  <CS_SettingCombineLayers>Regrouper les couches de même nom</CS_SettingCombineLayers>
+  <CS_SettingCombineLayersDescription>Si plusieurs couches ont le même nom, les regrouper dans une seule catégorie ?</CS_SettingCombineLayersDescription>
+  <CS_SettingArmoredCategories>Sous-catégories des habits blindés</CS_SettingArmoredCategories>
+  <CS_SettingArmoredCategoriesDescription>Ranger les habits qui ont des valeurs d'armure dans une sous-catégorie ?</CS_SettingArmoredCategoriesDescription>
+  <CS_SettingArmoredLowValue>Armure minimale pour être blindé : {0} %</CS_SettingArmoredLowValue>
+  <CS_SettingArmoredMin>0 % d'armure</CS_SettingArmoredMin>
+  <CS_SettingArmoredMax>200 % d'armure</CS_SettingArmoredMax>
+  <CS_SettingPsyfocusCategories>Sous-catégories de concentration psychique</CS_SettingPsyfocusCategories>
+  <CS_SettingPsyfocusCategoriesDescription>Ranger les habits qui ont des valeurs de concentration psychique dans une sous-catégorie ?</CS_SettingPsyfocusCategoriesDescription>
+  <CS_SettingRoyaltyCategories>Sous-catégories de la noblesse</CS_SettingRoyaltyCategories>
+  <CS_SettingRoyaltyCategoriesDescription>Ranger les habits dignes de la noblesse dans une sous-catégorie ?</CS_SettingRoyaltyCategoriesDescription>
   <CS_SettingSortOrder>Ordre de tri des catégories</CS_SettingSortOrder>
   <CS_SettingTech>Technologie</CS_SettingTech>
   <CS_SettingLayer>Couche</CS_SettingLayer>
   <CS_SettingMod>Mod</CS_SettingMod>
-  <CS_NoLayer>Non</CS_NoLayer>
-  <CS_Armored>Armure</CS_Armored>
-  <CS_Psyfocus>Psyfocus</CS_Psyfocus>
-  <CS_Royalty>Royalty</CS_Royalty>
-  <CS_SettingCEArmorModifier>Multiplicateur de valeur d'armure CE {0}</CS_SettingCEArmorModifier>
-  <CS_SettingCEDescription>Puisque Combat Extended modifie un système de blindage pour obtenir des valeurs généralement augmentées, ce multiplicateur est utilisé lorsque CE est chargé. La logique n'est pas parfaite car les correctifs CE peuvent ne pas augmenter les valeurs d'armure de la même manière, mais j'ai trouvé que 5 est un paramètre raisonnable pour les vêtements vanilla au moins.</CS_SettingCEDescription>
-  <!--The following translations were generated by https://www.deepl.com/-->
-  <CS_SettingTagCategories>Catégories de tags</CS_SettingTagCategories>
-  <CS_SettingTagCategoriesDescription>Les vêtements doivent-ils être triés en fonction des étiquettes qu'ils portent ?</CS_SettingTagCategoriesDescription>
+  <CS_NoLayer>Aucune</CS_NoLayer>
+  <CS_Armored>Blindé</CS_Armored>
+  <CS_Psyfocus>Concentration psychique</CS_Psyfocus>
+  <CS_Royalty>Noblesse</CS_Royalty>
+  <CS_SettingCEArmorModifier>Multiplicateur des valeurs d'armure de CE : {0}</CS_SettingCEArmorModifier>
+  <CS_SettingCEDescription>Combat Extended augmente en général les valeurs d'armure : ce multiplicateur sert quand CE est chargé. Le calcul n'est pas parfait, car les patchs de CE n'augmentent pas toutes les valeurs de la même façon, mais 5 est un réglage raisonnable, au moins pour les habits du jeu de base.</CS_SettingCEDescription>
+  <CS_SettingTagCategories>Catégories par étiquette</CS_SettingTagCategories>
+  <CS_SettingTagCategoriesDescription>Trier les habits selon leurs étiquettes ?</CS_SettingTagCategoriesDescription>
   <CS_SettingTag>Étiquette</CS_SettingTag>
-  <CS_CurrentModVersion>Version installée du module : {0}</CS_CurrentModVersion>
+  <CS_CurrentModVersion>Version du mod installée : {0}</CS_CurrentModVersion>
   <CS_SettingSpecialCategories>Sous-catégories spéciales</CS_SettingSpecialCategories>
-  <CS_SettingSpecialCategoriesDescription>Les vêtements spéciaux (aux propriétés uniques) doivent-ils être classés dans une sous-catégorie ?</CS_SettingSpecialCategoriesDescription>
-  <CS_SettingMechanitorCategories>Sous-catégories du mécanicien</CS_SettingMechanitorCategories>
-  <CS_SettingMechanitorCategoriesDescription>Les vêtements ayant des propriétés de mécanicien doivent-ils être triés dans une sous-catégorie ?</CS_SettingMechanitorCategoriesDescription>
+  <CS_SettingSpecialCategoriesDescription>Ranger les habits spéciaux (aux propriétés uniques) dans une sous-catégorie ?</CS_SettingSpecialCategoriesDescription>
+  <CS_SettingMechanitorCategories>Sous-catégories de méchanitor</CS_SettingMechanitorCategories>
+  <CS_SettingMechanitorCategoriesDescription>Ranger les habits aux propriétés de méchanitor dans une sous-catégorie ?</CS_SettingMechanitorCategoriesDescription>
   <CS_Special>Spécial</CS_Special>
-  <CS_Mechanitor>Mécanicien</CS_Mechanitor>
-  <CS_SettingGenderCategories>Sous-catégories de genre</CS_SettingGenderCategories>
-  <CS_SettingGenderCategoriesDescription>Les vêtements dont le port est limité par le sexe doivent-ils être classés dans une sous-catégorie ?</CS_SettingGenderCategoriesDescription>
+  <CS_Mechanitor>Méchanitor</CS_Mechanitor>
+  <CS_SettingGenderCategories>Sous-catégories par genre</CS_SettingGenderCategories>
+  <CS_SettingGenderCategoriesDescription>Ranger les habits réservés à un genre dans une sous-catégorie ?</CS_SettingGenderCategoriesDescription>
   <CS_Female>Femme</CS_Female>
   <CS_Male>Homme</CS_Male>
-  <CS_VerboseLogging>Journalisation verbeuse</CS_VerboseLogging>
-  <CS_VerboseLoggingDescription>Affiche des messages supplémentaires pour le débogage</CS_VerboseLoggingDescription>
+  <CS_VerboseLogging>Journal détaillé</CS_VerboseLogging>
+  <CS_VerboseLoggingDescription>Affiche des messages supplémentaires dans le journal pour le débogage</CS_VerboseLoggingDescription>
   <CS_UniqueLayerOnly>seulement</CS_UniqueLayerOnly>
-  <CS_SettingUniqueLayers>Générer des catégories pour les vêtements à couche unique</CS_SettingUniqueLayers>
-  <CS_SettingUniqueLayersDescription>Les vêtements qui n'appartiennent qu'à une seule couche seront également classés dans une catégorie distincte.</CS_SettingUniqueLayersDescription>
+  <CS_SettingUniqueLayers>Créer des catégories pour les habits à une seule couche</CS_SettingUniqueLayers>
+  <CS_SettingUniqueLayersDescription>Les habits qui n'appartiennent qu'à une seule couche sont aussi rangés dans une catégorie à part</CS_SettingUniqueLayersDescription>
 </LanguageData>
